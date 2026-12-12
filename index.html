@@ -272,12 +272,12 @@
     </div>
 
     <h1><span class="gold">FinYology</span> Project Presentations<br>Before the Discussion Committee</h1>
-    <p class="sub">8 projects over two days — 4 projects each day, and each team presents on its own at its scheduled time.</p>
+    <p class="sub">9 projects over two days — 4 projects on day one and 5 on day two, and each team presents on its own at its scheduled time.</p>
 
     <div class="chips">
       <span class="chip">Friday, December 11, 2026</span>
       <span class="chip">Saturday, December 12, 2026</span>
-      <span class="chip">8:00 – 10:00 PM Cairo time</span>
+      <span class="chip">Day One 8:00 – 10:00 PM · Day Two 6:00 – 8:30 PM Cairo time</span>
     </div>
 
     <div class="live" aria-live="polite">
@@ -286,9 +286,9 @@
       <div class="count" id="liveCount"></div>
     </div>
 
-    <a class="hero-enter" href="https://us05web.zoom.us/j/83767431594?pwd=fTS1pKoInmeUN3c8qnRpYwJKwqwBqS.1" target="_blank" rel="noopener">
+    <a class="hero-enter" href="https://us05web.zoom.us/j/86970849868?pwd=DobExuau63YTbZvVKSMBPQrnyfQ4EO.1" target="_blank" rel="noopener">
       Enter the presentation session on Zoom →
-      <small>Passcode if asked: <bdi>6qZ0WR</bdi> · Join only at your team&rsquo;s scheduled time</small>
+      <small>Passcode if asked: <bdi>bsg2aq</bdi> · Join only at your team&rsquo;s scheduled time</small>
     </a>
 
     <section class="committee" aria-label="Discussion committee">
@@ -350,7 +350,7 @@
 
   <h3 class="day-head">Day Two — Saturday, December 12
     <span class="today-badge" id="badge-day2" hidden>Today</span>
-    <span class="when">8:00 – 10:00 PM · 4 projects</span>
+    <span class="when">6:00 – 8:30 PM · 5 projects</span>
   </h3>
   <section class="timeline" id="timeline-day2" aria-label="Day two project times"></section>
 
@@ -363,22 +363,22 @@
       <div class="meet-item">
         <div>
           <div class="k">Meeting ID</div>
-          <div class="v">837 6743 1594</div>
+          <div class="v">869 7084 9868</div>
         </div>
-        <button class="copy-chip" type="button" data-copy="83767431594" data-ok="Meeting ID copied.">Copy</button>
+        <button class="copy-chip" type="button" data-copy="86970849868" data-ok="Meeting ID copied.">Copy</button>
       </div>
       <div class="meet-item">
         <div>
           <div class="k">Passcode</div>
-          <div class="v">6qZ0WR</div>
+          <div class="v">bsg2aq</div>
         </div>
-        <button class="copy-chip" type="button" data-copy="6qZ0WR" data-ok="Passcode copied.">Copy</button>
+        <button class="copy-chip" type="button" data-copy="bsg2aq" data-ok="Passcode copied.">Copy</button>
       </div>
     </div>
     <div class="linkrow" style="display:flex;gap:10px;flex-wrap:wrap">
       <button class="btn" id="copyInvite" type="button">Copy the invitation with link, passcode &amp; schedule</button>
     </div>
-    <a class="enter-btn" href="https://us05web.zoom.us/j/83767431594?pwd=fTS1pKoInmeUN3c8qnRpYwJKwqwBqS.1" target="_blank" rel="noopener">Enter the presentation session now →</a>
+    <a class="enter-btn" href="https://us05web.zoom.us/j/86970849868?pwd=DobExuau63YTbZvVKSMBPQrnyfQ4EO.1" target="_blank" rel="noopener">Enter the presentation session now →</a>
   </section>
 </main>
 
@@ -424,23 +424,26 @@ var DAYS = [
     short: "Saturday, December 12",
     dateISO: "2026-12-12",
     slots: [
-      { start:"20:00", end:"20:30", name:"Mizan", ar:"ميزان",
+      { start:"18:00", end:"18:30", name:"Mizan", ar:"ميزان",
         desc:"Fair, explainable credit scoring for people with no credit history.",
         team:"Zeyad · Fatma · Basant · Raghad" },
-      { start:"20:30", end:"21:00", name:"Sanad", ar:"سند",
+      { start:"18:30", end:"19:00", name:"Sanad", ar:"سند",
         desc:"An AI banking assistant that speaks the customer's language, with instant handover to a human agent when needed.",
         team:"Sanad Team" },
-      { start:"21:00", end:"21:30", name:"Smart Payments Manager", ar:"Qist AI",
+      { start:"19:00", end:"19:30", name:"Smart Payments Manager", ar:"Qist AI",
         desc:"One place for all instalments, bills and subscriptions, with the right reminder at the right time.",
         team:"Qist AI Team · Department of Data Science" },
-      { start:"21:30", end:"22:00", name:"TRADEBRIDGE AI", ar:"",
+      { start:"19:30", end:"20:00", name:"TRADEBRIDGE AI", ar:"",
         desc:"An AI platform that turns SME exporters' invoices and trade documents into a structured financing file that helps the bank assess foreign-buyer risk.",
-        team:"Mohamed Abdullah · Osman Osama · Mohamed Fathy · Kareem Adel" }
+        team:"Mohamed Abdullah · Osman Osama · Mohamed Fathy · Kareem Adel" },
+      { start:"20:00", end:"20:30", name:"MileFlex", ar:"",
+        desc:"Insurance that moves with your income — AI-powered income-linked, usage-based motor insurance.",
+        team:"Mariam Khaky · Zeina Mabrouk · Noura Abdallah · Moataz Baligh · Alaa Abdeltwab" }
     ]
   }
 ];
 
-var ORDER_EN = ["First presentation","Second presentation","Third presentation","Fourth presentation"];
+var ORDER_EN = ["First presentation","Second presentation","Third presentation","Fourth presentation","Fifth presentation"];
 
 function slotTimes(day, slot){
   var start = new Date(day.dateISO + "T" + slot.start + ":00+02:00").getTime();
@@ -544,7 +547,7 @@ function renderLive(){
 function dayText(day){
   var lines = ["🎓 FinYology project presentations before the discussion committee",
                "Egyptian Chinese University · Eissa Group · FinYology",
-               "📅 " + day.label + " — 8:00 to 10:00 PM Cairo time",
+               "📅 " + day.label + " — " + fmtTime(day.slots[0].start) + " to " + fmtTime(day.slots[day.slots.length-1].end) + " Cairo time",
                "Discussion committee: Assoc. Prof. Mahmoud Eissa (Computational Science & Business Administration) · Dr. Eman Nassar (Computer Science) · Dr. Randa Makled (Commerce)",
                "Each team presents on its own, 30 minutes maximum per presentation. Be ready 10 minutes before your slot and join only at your scheduled time.",
                ""];
@@ -572,9 +575,9 @@ function copyText(text, okMsg){
     navigator.clipboard.writeText(text).then(function(){ showToast(okMsg); }, fallback);
   } else fallback();
 }
-var MEETING_LINK = "https://us05web.zoom.us/j/83767431594?pwd=fTS1pKoInmeUN3c8qnRpYwJKwqwBqS.1";
-var MEETING_ID = "837 6743 1594";
-var MEETING_PASSCODE = "6qZ0WR";
+var MEETING_LINK = "https://us05web.zoom.us/j/86970849868?pwd=DobExuau63YTbZvVKSMBPQrnyfQ4EO.1";
+var MEETING_ID = "869 7084 9868";
+var MEETING_PASSCODE = "bsg2aq";
 document.querySelectorAll("[data-copy]").forEach(function(btn){
   btn.addEventListener("click", function(){
     copyText(btn.getAttribute("data-copy"), btn.getAttribute("data-ok") || "Copied.");
